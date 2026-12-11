@@ -8,81 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>FeedGenerator</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:11:11 +0000</lastBuildDate>
-    <item>
-      <title>One Pager 1973年大豆ショック：背景は今日の状況に酷似</title>
-      <link>https://www.marubeni.com/jp/research/report/data/20260630_enomoto.pdf</link>
-      <description>タグ: 政治経済, 産業, 米国, 世界
-著者: 榎本　裕洋
-ファイルサイズ: 1MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20260630_enomoto.pdf</guid>
-      <category>政治経済</category>
-      <category>産業</category>
-      <category>米国</category>
-      <category>世界</category>
-      <pubDate>Mon, 29 Jun 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China Economic Outlook　2026年6月 内需は落ち込みを深めつつ二極化が先鋭化/欧州・日本との摩擦が目立った展開</title>
-      <link>https://www.marubeni.com/jp/research/report/data/ChinaEconomicOutlook_20260601.pdf</link>
-      <description>タグ: 政治経済, 産業, 中国
-著者: 鈴木　貴元
-ファイルサイズ: 4MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/ChinaEconomicOutlook_20260601.pdf</guid>
-      <category>政治経済</category>
-      <category>産業</category>
-      <category>中国</category>
-      <pubDate>Mon, 06 Jul 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>世界経済概況（日米中欧） 米国：低い失業率の背景にある労働参加率の低下に注目</title>
-      <link>https://www.marubeni.com/jp/research/report/data/WeeklyBriefing20260707.pdf</link>
-      <description>タグ: 政治経済, 産業, 日本, 米国, 中国, 欧州
-著者: 浦野　愛理，堅川　陽平，松尾　朋紀，李　雪連
-ファイルサイズ: 1MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/WeeklyBriefing20260707.pdf</guid>
-      <category>政治経済</category>
-      <category>産業</category>
-      <category>日本</category>
-      <category>米国</category>
-      <category>中国</category>
-      <category>欧州</category>
-      <pubDate>Mon, 06 Jul 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>One Pager AIモデル開発企業の収益性の考察</title>
-      <link>https://www.marubeni.com/jp/research/report/data/20260707_sagawa_AImodel.pdf</link>
-      <description>タグ: 産業, 米国, 世界
-著者: 佐川　未来
-ファイルサイズ: 1MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20260707_sagawa_AImodel.pdf</guid>
-      <category>産業</category>
-      <category>米国</category>
-      <category>世界</category>
-      <pubDate>Mon, 06 Jul 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>One Pager 中東危機による供給混乱が日本の経済安全保障に与える教訓</title>
-      <link>https://www.marubeni.com/jp/research/report/data/20260707_tamaoki_MiddleEastcrisis.pdf</link>
-      <description>タグ: 政治経済, 日本
-著者: 玉置　浩平
-ファイルサイズ: 1MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20260707_tamaoki_MiddleEastcrisis.pdf</guid>
-      <category>政治経済</category>
-      <category>日本</category>
-      <pubDate>Mon, 06 Jul 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>One Pager 供給ショック下の金融政策を縛る財政余地と国債市場</title>
-      <link>https://www.marubeni.com/jp/research/report/data/20260707_matsuo_GovernmentbondMarket.pdf</link>
-      <description>タグ: 政治経済, 世界
-著者: 松尾　朋紀
-ファイルサイズ: 1MB</description>
-      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20260707_matsuo_GovernmentbondMarket.pdf</guid>
-      <category>政治経済</category>
-      <category>世界</category>
-      <pubDate>Mon, 06 Jul 2026 15:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 23:47:49 +0000</lastBuildDate>
     <item>
       <title>エルニーニョが世界経済に与えうる影響</title>
       <link>https://www.marubeni.com/jp/research/report/data/202600704_ElNino.pdf</link>
@@ -1271,6 +1197,83 @@
       <category>金融</category>
       <category>世界</category>
       <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>世界経済概況（日米中欧） 欧州：ECB、今月の利上げ実施はほぼ確実</title>
+      <link>https://www.marubeni.com/jp/research/report/data/WeeklyBriefing20261208.pdf</link>
+      <description>タグ: 政治経済, 産業, 金融, 日本, 米国, 中国, 欧州
+著者: 浦野　愛理，堅川　陽平，松尾　朋紀，李　雪連
+ファイルサイズ: 1MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/WeeklyBriefing20261208.pdf</guid>
+      <category>政治経済</category>
+      <category>産業</category>
+      <category>金融</category>
+      <category>日本</category>
+      <category>米国</category>
+      <category>中国</category>
+      <category>欧州</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Pager アフリカ最大のIPOがもたらすナイジェリア資本市場の変容</title>
+      <link>https://www.marubeni.com/jp/research/report/data/20261208_sagawa_Africa.pdf</link>
+      <description>タグ: 政治経済, 金融, アフリカ
+著者: 佐川　未来
+ファイルサイズ: 1MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20261208_sagawa_Africa.pdf</guid>
+      <category>政治経済</category>
+      <category>金融</category>
+      <category>アフリカ</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Pager スペイン総選挙で右派が勝利：欧州の極右「防火壁」は崩れるか</title>
+      <link>https://www.marubeni.com/jp/research/report/data/20261208_katakawa_Spain.pdf</link>
+      <description>タグ: 政治経済, 欧州
+著者: 堅川　陽平
+ファイルサイズ: 1MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20261208_katakawa_Spain.pdf</guid>
+      <category>政治経済</category>
+      <category>欧州</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Pager 供給網の再編から読む2027年</title>
+      <link>https://www.marubeni.com/jp/research/report/data/20261208_kuwana_2027.pdf</link>
+      <description>タグ: 政治経済, 金融, 世界
+著者: 桒名　奈美
+ファイルサイズ: 1MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20261208_kuwana_2027.pdf</guid>
+      <category>政治経済</category>
+      <category>金融</category>
+      <category>世界</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Marubeni Global Insight 2027： 地政学の揺らぎとAIの試練、適応力が成長を分ける</title>
+      <link>https://www.marubeni.com/jp/research/report/data/20261207_MarubeniGlobalInsight2027.pdf</link>
+      <description>タグ: 政治経済, 産業, 金融, 世界
+著者: 丸紅経済研究所
+ファイルサイズ: 3MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/20261207_MarubeniGlobalInsight2027.pdf</guid>
+      <category>政治経済</category>
+      <category>産業</category>
+      <category>金融</category>
+      <category>世界</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>China Economic Outlook　2026年11月 内需の落ち込みが深まる。株価下落が深刻に/中ロ米首脳会談で「平和宣言」</title>
+      <link>https://www.marubeni.com/jp/research/report/data/ChinaEconomicOutlook_202611.pdf</link>
+      <description>タグ: 政治経済, 産業, 金融, 中国
+著者: 鈴木　貴元
+ファイルサイズ: 3MB</description>
+      <guid isPermaLink="true">https://www.marubeni.com/jp/research/report/data/ChinaEconomicOutlook_202611.pdf</guid>
+      <category>政治経済</category>
+      <category>産業</category>
+      <category>金融</category>
+      <category>中国</category>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
